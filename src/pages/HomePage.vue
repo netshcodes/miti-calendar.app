@@ -16,7 +16,7 @@ function shouldPlay() {
     if (sessionStorage.getItem("miti-hero")) return false;
     sessionStorage.setItem("miti-hero", "1");
   } catch {
-    // Private mode can block storage. The entrance still plays.
+    return true;
   }
   return true;
 }

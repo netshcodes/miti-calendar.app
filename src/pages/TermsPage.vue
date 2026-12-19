@@ -1,6 +1,6 @@
 <template>
   <article class="doc">
-    <h1 class="rise">
+    <h1>
       Terms of Use
     </h1>
     <p class="doc-date">

@@ -46,7 +46,6 @@ const routes: RouteRecordRaw[] = [
       description: 'Terms of Use for Miti, the Nepali calendar app for iOS.',
     },
   },
-  // Unknown paths fall back to the landing page.
   { path: '/:pathMatch(.*)*', redirect: '/' },
 ]
 
