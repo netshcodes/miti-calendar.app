@@ -32,10 +32,15 @@ pnpm preview
 
 ## Deploy
 
-`dist/` is a SPA. The host must serve `index.html` for unknown paths so `/privacy` and `/support` resolve.
+`dist/` is a SPA. `public/_redirects` rewrites unknown paths to `/index.html` with status 200, so `/privacy` and `/support` load on Cloudflare Pages. Existing files such as `/icon.png` are still served as files.
 
-- Netlify or Cloudflare Pages uses `public/_redirects` (`/* /index.html 200`).
-- Vercel uses `vercel.json`.
+Cloudflare Pages project settings:
+
+- Build command: `pnpm build`
+- Build output directory: `dist`
+- Node.js version comes from `.node-version` (`22.12.0`). Vite 8 refuses older Node.
+
+`vercel.json` is unused on Cloudflare Pages.
 
 ## Assets
 
