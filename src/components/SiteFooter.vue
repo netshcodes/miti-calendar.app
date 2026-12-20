@@ -7,7 +7,11 @@
           Miti
         </p>
         <p>Nepali calendar for iOS.</p>
-        <p>Coming soon on the App Store.</p>
+        <p>
+          <a href="https://apps.apple.com/us/app/miti-nepali-calendar/id6849415384">
+            Download on the App Store
+          </a>
+        </p>
       </div>
 
       <div>

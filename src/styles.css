@@ -393,6 +393,17 @@ html.nav-open body {
   letter-spacing: -0.01em;
 }
 
+.soon a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 1px;
+  transition: background-size 200ms var(--ease-out);
+}
+
 .stage {
   position: relative;
   flex: 1;

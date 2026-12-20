@@ -48,7 +48,13 @@ onUnmounted(() => {
               calendar works offline.
             </p>
             <br />
-            <p class="soon">Coming soon on the App Store.</p>
+            <p class="soon">
+              <a
+                href="https://apps.apple.com/us/app/miti-nepali-calendar/id6849415384"
+              >
+                Download on the App Store
+              </a>
+            </p>
             <br />
           </div>
         </div>
